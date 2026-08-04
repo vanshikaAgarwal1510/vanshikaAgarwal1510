@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Vanshika 👋
 
-<!--
-**vanshikaAgarwal1510/vanshikaAgarwal1510** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Engineer | Flutter & ASP.NET Core Developer
 
-Here are some ideas to get you started:
+I enjoy building scalable mobile and full-stack applications while learning modern cloud and AI technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+
+### Languages
+- Dart
+- C#
+- SQL
+- Java (Basic)
+
+### Frontend
+- Flutter
+- React
+- TypeScript
+
+### Backend
+- ASP.NET Core Web API
+- Entity Framework Core
+- REST APIs
+- JWT Authentication
+
+### Database
+- PostgreSQL
+- Firebase
+
+### Tools
+- Git
+- Azure
+- Postman
+- Swagger
+
+## 📌 Featured Projects
+
+### 🏥 Hospital Management System *(Ongoing)*
+React • ASP.NET Core • PostgreSQL
+
+### 🍽️ Campus Bite
+Flutter • ASP.NET Core • PostgreSQL
+
+### 🤖 AI Document Assistant *(Ongoing)*
+React • ASP.NET Core • Azure OpenAI
+
+## 📫 Contact
+
+- LinkedIn: https://linkedin.com/in/vanshika-agarwal-05017
+- Email: vinshikaagarwal@gmail.com
